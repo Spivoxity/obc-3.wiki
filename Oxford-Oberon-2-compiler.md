@@ -33,7 +33,7 @@ build process also uses some scripts written in Tcl.
 * Notes on [[Oberon07 checklist|changes in Oberon07]].
 * Another page has links to some (slightly outdated) [[Design documents for OBC|design documents]] for the compiler.
 
-==Acknowledgements==
+## Acknowledgements ##
 
 The binary distributions include the Objective Caml run-time system.
 which is covered by the GNU Library Public Licence.
@@ -41,14 +41,14 @@ The GUI for the debugger is implemented using the @lablgtk@ bindings from OCaml 
 an adapted version of the @lablgtk@ source is included in the sources for OBC.
 Objective Caml may be obtained from http://caml.inria.fr.
 
-==Software Licence==
+## Software Licence ##
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
 
-# Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
-# Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
-# The name of the author may not be used to endorse or promote products derived from this software without specific prior written permission.
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+3. The name of the author may not be used to endorse or promote products derived from this software without specific prior written permission.
 
 <b>This software is provided by the author "as is" and any express or
 implied warranties, including, but not limited to, the implied warranties
