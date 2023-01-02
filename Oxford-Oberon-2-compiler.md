@@ -37,7 +37,7 @@ build process also uses some scripts written in Tcl.
 
 The binary distributions include the Objective Caml run-time system.
 which is covered by the GNU Library Public Licence.
-The GUI for the debugger is implemented using the @lablgtk@ bindings from OCaml to GTK;
+The GUI for the debugger is implemented using the `lablgtk` bindings from OCaml to GTK;
 an adapted version of the @lablgtk@ source is included in the sources for OBC.
 Objective Caml may be obtained from http://caml.inria.fr.
 
